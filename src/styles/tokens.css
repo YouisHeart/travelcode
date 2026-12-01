@@ -1,0 +1,78 @@
+/**
+ * 设计变量（Design Tokens）
+ * 颜色与尺寸取自「通信行程卡」原型稿：主色 #53A46C，导航底色 #F6F6F6。
+ * 组件只消费变量，不直接写死色值，便于统一换肤与后续暗色扩展。
+ */
+:root {
+  /* ---------- 品牌色 ---------- */
+  --tc-green: #2ba568;
+  --tc-green-hover: #4b9762;
+  --tc-green-active: #438a58;
+  --tc-green-deep: #3c7f52;
+  --tc-green-text: #4a9463;
+  --tc-green-mist: #dcefe4;
+  --tc-green-mist-soft: #e9f8f0;
+  --tc-green-wash: #f1faf5;
+
+  /* ---------- 中性色 ---------- */
+  --tc-ink: #1a1a1a;
+  --tc-ink-2: #3d3d3d;
+  --tc-ink-3: #6f7378;
+  --tc-ink-4: #9aa0a6;
+  --tc-line: #ececec;
+  --tc-line-soft: #f2f3f5;
+  --tc-fill: #f5f6f8;
+  --tc-white: #ffffff;
+  --tc-nav: #f6f6f6;
+  --tc-bar: #f8f8f8;
+  --tc-backdrop: rgba(17, 24, 20, 0.45);
+
+  /* ---------- 语义色 ---------- */
+  --tc-danger: #e34d59;
+  --tc-danger-soft: #fdecec;
+
+  /* ---------- 圆角 ---------- */
+  --tc-radius-sm: 8px;
+  --tc-radius-md: 12px;
+  --tc-radius-lg: 16px;
+  --tc-radius-sheet: 20px;
+  --tc-radius-pill: 999px;
+
+  /* ---------- 尺寸 ---------- */
+  --tc-nav-h: 50px;
+  --tc-bar-h: 64px;
+  --tc-page-x: clamp(18px, 7.2vw, 32px);
+
+  /* ---------- 字体 ---------- */
+  --tc-font:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'HarmonyOS Sans SC', 'MiSans',
+    'Helvetica Neue', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+
+  /* ---------- 阴影 ---------- */
+  --tc-shadow-card: 0 4px 16px rgba(22, 74, 42, 0.1);
+  --tc-shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.12);
+  --tc-shadow-capsule: 0 1px 3px rgba(0, 0, 0, 0.08), 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+
+  /* ---------- 动效 ---------- */
+  --tc-ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --tc-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --tc-dur-fast: 160ms;
+  --tc-dur: 240ms;
+  --tc-dur-slow: 340ms;
+
+  /* ---------- 层级 ---------- */
+  --tc-z-nav: 10;
+  --tc-z-bar: 20;
+  --tc-z-sheet: 100;
+
+  /* ---------- Element Plus 主题桥接 ---------- */
+  --el-color-primary: var(--tc-green);
+  --el-color-primary-light-3: #7cbb8f;
+  --el-color-primary-light-5: #a3d1b1;
+  --el-color-primary-light-7: #c9e5d3;
+  --el-color-primary-light-8: #dcf0e4;
+  --el-color-primary-light-9: #eef8f2;
+  --el-color-primary-dark-2: var(--tc-green-hover);
+  --el-border-radius-base: var(--tc-radius-md);
+  --el-font-family: var(--tc-font);
+}

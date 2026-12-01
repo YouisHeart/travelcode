@@ -1,0 +1,6 @@
+# 该卷被标记为 dirty，以下两个空目录存在文件系统错误（无法访问/删除），
+# 搜索、格式化等递归工具需要忽略；执行 chkdsk /f 后可删除本文件中的条目。
+src/router
+design/shots
+node_modules
+dist
